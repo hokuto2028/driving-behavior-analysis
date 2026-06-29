@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.pyc
+venv/
+.env
+
+# Data
+data/
+dataset/
+*.csv
+*.pkl
+*.npy
+*.txt
+
+# Results
+result*/
+result_all/
+*.png
+*.jpg
+*.pdf
+
+# OS
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
+result_graph/
